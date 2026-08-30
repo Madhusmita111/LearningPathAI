@@ -1,0 +1,83 @@
+[
+  {
+    "id": "python_assessment",
+    "title": "Python Fundamentals Assessment",
+    "skill": "python",
+    "questions": [
+      {
+        "question": "Which data structure stores key-value pairs in Python?",
+        "options": [
+          "List",
+          "Tuple",
+          "Dictionary",
+          "Set"
+        ],
+        "answer": "Dictionary"
+      },
+      {
+        "question": "Which keyword is used to define a function?",
+        "options": [
+          "function",
+          "def",
+          "fun",
+          "define"
+        ],
+        "answer": "def"
+      }
+    ]
+  },
+  {
+    "id": "statistics_assessment",
+    "title": "Statistics Fundamentals Assessment",
+    "skill": "statistics",
+    "questions": [
+      {
+        "question": "What does the mean represent?",
+        "options": [
+          "The middle value",
+          "The average value",
+          "The most frequent value",
+          "The largest value"
+        ],
+        "answer": "The average value"
+      },
+      {
+        "question": "Which measure represents the spread of data?",
+        "options": [
+          "Mean",
+          "Median",
+          "Standard deviation",
+          "Mode"
+        ],
+        "answer": "Standard deviation"
+      }
+    ]
+  },
+  {
+    "id": "ml_assessment",
+    "title": "Machine Learning Assessment",
+    "skill": "machine_learning",
+    "questions": [
+      {
+        "question": "Which algorithm is commonly used for classification?",
+        "options": [
+          "Linear Regression",
+          "Logistic Regression",
+          "K-Means",
+          "PCA"
+        ],
+        "answer": "Logistic Regression"
+      },
+      {
+        "question": "What is overfitting?",
+        "options": [
+          "Model performs poorly on training data",
+          "Model performs well on training data but poorly on unseen data",
+          "Model has no features",
+          "Model has too little data"
+        ],
+        "answer": "Model performs well on training data but poorly on unseen data"
+      }
+    ]
+  }
+]

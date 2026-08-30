@@ -1,0 +1,52 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Programming"
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "Data"
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "category": "Mathematics"
+  },
+  {
+    "id": "data_visualization",
+    "name": "Data Visualization",
+    "category": "Data"
+  },
+  {
+    "id": "machine_learning",
+    "name": "Machine Learning",
+    "category": "AI"
+  },
+  {
+    "id": "deep_learning",
+    "name": "Deep Learning",
+    "category": "AI"
+  },
+  {
+    "id": "mlops",
+    "name": "MLOps",
+    "category": "Engineering"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "category": "DevOps"
+  },
+  {
+    "id": "excel",
+    "name": "Excel",
+    "category": "Data"
+  },
+  {
+    "id": "power_bi",
+    "name": "Power BI",
+    "category": "Visualization"
+  }
+]

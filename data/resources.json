@@ -1,0 +1,82 @@
+[
+  {
+    "id": "python_ml",
+    "title": "Python for Machine Learning",
+    "type": "Course",
+    "skills": ["python"],
+    "difficulty": "Beginner",
+    "duration_hours": 12
+  },
+  {
+    "id": "statistics_foundations",
+    "title": "Statistics Foundations",
+    "type": "Course",
+    "skills": ["statistics"],
+    "difficulty": "Beginner",
+    "duration_hours": 15
+  },
+  {
+    "id": "sql_data",
+    "title": "SQL for Data Science",
+    "type": "Course",
+    "skills": ["sql"],
+    "difficulty": "Intermediate",
+    "duration_hours": 12
+  },
+  {
+    "id": "data_visualization",
+    "title": "Data Visualization Fundamentals",
+    "type": "Course",
+    "skills": ["data_visualization"],
+    "difficulty": "Beginner",
+    "duration_hours": 10
+  },
+  {
+    "id": "ml_foundations",
+    "title": "Machine Learning Fundamentals",
+    "type": "Course",
+    "skills": ["machine_learning"],
+    "difficulty": "Intermediate",
+    "duration_hours": 20
+  },
+  {
+    "id": "deep_learning",
+    "title": "Deep Learning Fundamentals",
+    "type": "Course",
+    "skills": ["deep_learning"],
+    "difficulty": "Advanced",
+    "duration_hours": 25
+  },
+  {
+    "id": "mlops",
+    "title": "Introduction to MLOps",
+    "type": "Course",
+    "skills": ["mlops", "docker"],
+    "difficulty": "Advanced",
+    "duration_hours": 18
+  },
+  {
+    "id": "ml_project",
+    "title": "End-to-End Machine Learning Project",
+    "type": "Project",
+    "skills": ["python", "machine_learning"],
+    "difficulty": "Intermediate",
+    "duration_hours": 20
+  },
+  {
+    "id": "data_analysis_project",
+    "title": "Real-World Data Analysis Project",
+    "type": "Project",
+    "skills": ["python", "sql", "data_visualization"],
+    "difficulty": "Intermediate",
+    "duration_hours": 15
+  },
+  {
+    "id": "ml_assessment",
+    "title": "Machine Learning Knowledge Assessment",
+    "type": "Assessment",
+    "skills": ["machine_learning"],
+    "difficulty": "Intermediate",
+    "duration_hours": 1
+  }
+]
